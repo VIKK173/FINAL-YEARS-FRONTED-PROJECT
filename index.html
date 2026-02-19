@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Service Hub - Professional Home Services</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode.js/1.5.3/qrcode.min.js"></script>
     <style>
         * {
@@ -25,11 +27,11 @@
         header {
             background: rgba(255, 255, 255, 0.98);
             backdrop-filter: blur(10px);
-            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
             position: sticky;
             top: 0;
             z-index: 1000;
-            border-bottom: 1px solid rgba(0,0,0,0.05);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
         }
 
         nav {
@@ -44,7 +46,7 @@
         .logo {
             font-size: 1.6rem;
             font-weight: 800;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -58,7 +60,7 @@
         .logo-icon {
             width: 36px;
             height: 36px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             border-radius: 8px;
             display: flex;
             align-items: center;
@@ -85,11 +87,11 @@
         }
 
         .nav-links a:hover {
-            color: #667eea;
+            color: #ec4899;
         }
 
         .nav-btn {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             color: white;
             padding: 0.7rem 1.8rem;
             border: none;
@@ -116,7 +118,7 @@
             width: 40px;
             height: 40px;
             border-radius: 50%;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -138,7 +140,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: rgba(0,0,0,0.7);
+            background: rgba(0, 0, 0, 0.7);
             backdrop-filter: blur(5px);
             z-index: 2000;
             align-items: center;
@@ -152,7 +154,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: rgba(0,0,0,0.7);
+            background: rgba(0, 0, 0, 0.7);
             backdrop-filter: blur(5px);
             z-index: 2000;
             align-items: center;
@@ -171,7 +173,7 @@
             max-width: 450px;
             width: 90%;
             animation: slideUp 0.4s ease;
-            box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
             position: relative;
         }
 
@@ -228,7 +230,7 @@
         }
 
         .auth-tab.active {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             color: white;
         }
 
@@ -264,7 +266,7 @@
 
         .form-group input:focus {
             outline: none;
-            border-color: #667eea;
+            border-color: #ec4899;
             box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
         }
 
@@ -282,7 +284,7 @@
 
         .form-group textarea:focus {
             outline: none;
-            border-color: #667eea;
+            border-color: #ec4899;
             box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
         }
 
@@ -300,7 +302,7 @@
 
         .form-group select:focus {
             outline: none;
-            border-color: #667eea;
+            border-color: #ec4899;
             box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
         }
 
@@ -336,7 +338,7 @@
         .auth-submit {
             width: 100%;
             padding: 1rem;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             color: white;
             border: none;
             border-radius: 10px;
@@ -377,13 +379,13 @@
         }
 
         .social-btn:hover {
-            border-color: #667eea;
+            border-color: #ec4899;
             transform: translateY(-2px);
         }
 
         /* Hero Section */
         .hero {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             color: white;
             padding: 5rem 2rem 6rem;
             position: relative;
@@ -469,14 +471,14 @@
 
         .category-card:hover {
             transform: translateY(-8px);
-            border-color: #667eea;
+            border-color: #ec4899;
             box-shadow: 0 20px 40px rgba(102, 126, 234, 0.2);
         }
 
         .category-image {
             width: 100%;
             height: 160px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             border-radius: 16px;
             margin-bottom: 1.5rem;
             display: flex;
@@ -485,14 +487,37 @@
             font-size: 4rem;
         }
 
-        .category-card:nth-child(1) .category-image { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
-        .category-card:nth-child(2) .category-image { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
-        .category-card:nth-child(3) .category-image { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
-        .category-card:nth-child(4) .category-image { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
-        .category-card:nth-child(5) .category-image { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
-        .category-card:nth-child(6) .category-image { background: linear-gradient(135deg, #30cfd0 0%, #330867 100%); }
-        .category-card:nth-child(7) .category-image { background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); }
-        .category-card:nth-child(8) .category-image { background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); }
+        .category-card:nth-child(1) .category-image {
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
+        }
+
+        .category-card:nth-child(2) .category-image {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .category-card:nth-child(3) .category-image {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        .category-card:nth-child(4) .category-image {
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+        }
+
+        .category-card:nth-child(5) .category-image {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+        }
+
+        .category-card:nth-child(6) .category-image {
+            background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+        }
+
+        .category-card:nth-child(7) .category-image {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+        }
+
+        .category-card:nth-child(8) .category-image {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+        }
 
         .category-card h3 {
             font-size: 1.3rem;
@@ -534,8 +559,8 @@
 
         .service-card:hover {
             transform: translateY(-8px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
-            border-color: #667eea;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            border-color: #ec4899;
         }
 
         .service-image {
@@ -597,7 +622,7 @@
         }
 
         .book-btn {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             color: white;
             padding: 0.8rem 1.8rem;
             border: none;
@@ -622,7 +647,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: rgba(0,0,0,0.7);
+            background: rgba(0, 0, 0, 0.7);
             backdrop-filter: blur(5px);
             z-index: 2000;
             align-items: center;
@@ -637,7 +662,7 @@
             max-width: 600px;
             width: 90%;
             animation: slideUp 0.4s ease;
-            box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
             position: relative;
             margin: 2rem;
         }
@@ -694,7 +719,7 @@
         }
 
         .progress-step.active .progress-circle {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             color: white;
         }
 
@@ -740,18 +765,18 @@
             object-fit: cover;
         }
 
-            .booking-service-info .price {
-                font-size: 1.5rem;
-            }
+        .booking-service-info .price {
+            font-size: 1.5rem;
+        }
 
-            .time-slot-grid {
-                display: grid;
-                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-                gap: 2rem;
-                margin-top: 2rem;
-            }
+        .time-slot-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
 
-            .time-slot {
+        .time-slot {
             padding: 1rem;
             border: 2px solid #e5e7eb;
             border-radius: 10px;
@@ -762,12 +787,12 @@
         }
 
         .time-slot:hover {
-            border-color: #667eea;
+            border-color: #ec4899;
         }
 
         .time-slot.selected {
-            border-color: #667eea;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-color: #ec4899;
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             color: white;
         }
 
@@ -791,38 +816,38 @@
             position: relative;
         }
 
-#qrcode {
+        #qrcode {
             position: relative;
         }
 
-.qr-code-logo {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 60px;
-    height: 60px;
-    background-color: white;
-    border-radius: 50%;
-    padding: 6px;
-    box-shadow: 0 0 12px rgba(0,0,0,0.15);
-    z-index: 10;
-    border: 2px solid #f0f0f0;
-}
+        .qr-code-logo {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            height: 60px;
+            background-color: white;
+            border-radius: 50%;
+            padding: 6px;
+            box-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+            z-index: 10;
+            border: 2px solid #f0f0f0;
+        }
 
         .qr-instructions {
-                font-size: 0.95rem;
-                color: #6b7280;
-                margin: 1rem 0;
-                line-height: 1.6;
-            }
+            font-size: 0.95rem;
+            color: #6b7280;
+            margin: 1rem 0;
+            line-height: 1.6;
+        }
 
-            .qr-amount {
-                font-size: 1.5rem;
-                font-weight: 700;
-                color: #667eea;
-                margin: 1rem 0;
-            }
+        .qr-amount {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #ec4899;
+            margin: 1rem 0;
+        }
 
         /* Feedback/Rating Form */
         .feedback-container {
@@ -863,14 +888,14 @@
             cursor: pointer;
             transition: all 0.2s;
             color: #d1d5db;
-            text-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
         }
 
         .star:hover,
         .star.active {
             color: #fbbf24;
             transform: scale(1.2);
-            text-shadow: 0 2px 8px rgba(251,191,36,0.4);
+            text-shadow: 0 2px 8px rgba(251, 191, 36, 0.4);
         }
 
         .feedback-textarea {
@@ -887,7 +912,7 @@
 
         .feedback-textarea:focus {
             outline: none;
-            border-color: #667eea;
+            border-color: #ec4899;
             box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
         }
 
@@ -916,15 +941,20 @@
             width: 20px;
             height: 20px;
             border: 3px solid #f3f4f6;
-            border-top: 3px solid #667eea;
+            border-top: 3px solid #ec4899;
             border-radius: 50%;
             animation: spin 1s linear infinite;
             margin-right: 10px;
         }
 
         @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
         }
 
         .payment-success {
@@ -973,7 +1003,7 @@
         .btn-primary {
             flex: 1;
             padding: 1rem;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             color: white;
             border: none;
             border-radius: 10px;
@@ -1067,13 +1097,13 @@
         }
 
         .payment-option:hover {
-            border-color: #667eea;
+            border-color: #ec4899;
             box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
             transform: translateY(-2px);
         }
 
         .payment-option.selected {
-            border-color: #667eea;
+            border-color: #ec4899;
             background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
             box-shadow: 0 4px 12px rgba(102, 126, 234, 0.25);
         }
@@ -1085,7 +1115,7 @@
             right: 8px;
             width: 24px;
             height: 24px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             color: white;
             border-radius: 50%;
             display: flex;
@@ -1149,13 +1179,13 @@
         }
 
         .footer-section a:hover {
-            color: #667eea;
+            color: #ec4899;
         }
 
         .footer-bottom {
             text-align: center;
             padding-top: 2rem;
-            border-top: 1px solid rgba(255,255,255,0.1);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
             color: #9ca3af;
         }
 
@@ -1168,13 +1198,13 @@
             max-height: 90vh;
             overflow-y: auto;
             animation: slideUp 0.4s ease;
-            box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
             position: relative;
             margin: 2rem;
         }
 
         .dashboard-header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             color: white;
             padding: 2rem;
             border-radius: 24px 24px 0 0;
@@ -1210,15 +1240,15 @@
             display: flex;
             align-items: center;
             gap: 1rem;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
             transition: all 0.3s ease;
             border: 1px solid #e5e7eb;
         }
 
         .stat-card:hover {
             transform: translateY(-4px);
-            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
-            border-color: #667eea;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            border-color: #ec4899;
         }
 
         .stat-card.clickable {
@@ -1232,7 +1262,7 @@
         .stat-icon {
             width: 50px;
             height: 50px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
             border-radius: 12px;
             display: flex;
             align-items: center;
@@ -1287,7 +1317,7 @@
         }
 
         .action-btn:hover {
-            border-color: #667eea;
+            border-color: #ec4899;
             background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
             transform: translateY(-2px);
             box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
@@ -1332,7 +1362,7 @@
         }
 
         .booking-item:hover {
-            border-color: #667eea;
+            border-color: #ec4899;
             box-shadow: 0 4px 12px rgba(102, 126, 234, 0.1);
         }
 
@@ -1422,7 +1452,7 @@
             background: #f9fafb;
             padding: 1.2rem;
             border-radius: 10px;
-            border-left: 4px solid #667eea;
+            border-left: 4px solid #ec4899;
         }
 
         .info-item label {
@@ -1449,12 +1479,201 @@
             border-radius: 0 0 24px 24px;
         }
 
+        /* Tracking Modal */
+        .tracking-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(5px);
+            z-index: 3000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .tracking-container {
+            background: white;
+            border-radius: 20px;
+            max-width: 600px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+            animation: slideUp 0.4s ease;
+        }
+
+        .tracking-header {
+            padding: 2rem;
+            border-bottom: 1px solid #e5e7eb;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .tracking-header h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin: 0;
+        }
+
+        .tracking-close {
+            background: none;
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            color: #6b7280;
+            transition: color 0.3s ease;
+        }
+
+        .tracking-close:hover {
+            color: #1a1a1a;
+        }
+
+        .tracking-content {
+            padding: 2rem;
+        }
+
+        .tracking-info {
+            margin-bottom: 2rem;
+        }
+
+        .tracking-info h4 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 1rem;
+        }
+
+        .tracking-info p {
+            margin-bottom: 0.5rem;
+            color: #4b5563;
+        }
+
+        .tracking-timeline {
+            background: #f8fafc;
+            border-radius: 15px;
+            padding: 1.5rem;
+        }
+
+        .tracking-timeline h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-item {
+            display: flex;
+            gap: 1rem;
+            padding: 1rem;
+            border-left: 3px solid #e5e7eb;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .timeline-item:last-child {
+            border-left: none;
+        }
+
+        .timeline-time {
+            font-size: 0.85rem;
+            color: #6b7280;
+            min-width: 120px;
+        }
+
+        .timeline-status {
+            font-weight: 600;
+            color: #1a1a1a;
+            min-width: 100px;
+        }
+
+        .timeline-notes {
+            flex: 1;
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+
+        /* Enhanced Booking Items */
+        .booking-item {
+            background: white;
+            border-radius: 15px;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .booking-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+            border-color: #667eea;
+        }
+
+        .booking-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .booking-service {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #1a1a1a;
+        }
+
+        .booking-status {
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: white;
+        }
+
+        .booking-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.8rem;
+        }
+
+        .booking-info {
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+        }
+
+        .booking-label {
+            font-size: 0.85rem;
+            color: #6b7280;
+            font-weight: 600;
+        }
+
+        .booking-actions {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .booking-actions .btn-primary,
+        .booking-actions .btn-secondary {
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+        }
+
         /* Animations */
         @keyframes slideUp {
             from {
                 opacity: 0;
                 transform: translateY(50px);
             }
+
             to {
                 opacity: 1;
                 transform: translateY(0);
@@ -1466,6 +1685,7 @@
                 opacity: 0;
                 transform: translateY(30px);
             }
+
             to {
                 opacity: 1;
                 transform: translateY(0);
@@ -1476,6 +1696,7 @@
             from {
                 transform: scale(0);
             }
+
             to {
                 transform: scale(1);
             }
@@ -1485,14 +1706,31 @@
 
         /* Responsive */
         @media (max-width: 768px) {
-            .nav-links { display: none; }
-            .hero h1 { font-size: 2.2rem; }
-            .section-title { font-size: 2rem; }
-            .category-grid, .service-grid { grid-template-columns: 1fr; }
-            .auth-container, .booking-container { padding: 2rem; }
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .category-grid,
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .auth-container,
+            .booking-container {
+                padding: 2rem;
+            }
         }
     </style>
 </head>
+
 <body>
     <!-- Header -->
     <header>
@@ -1573,7 +1811,10 @@
             </div>
             <div class="service-grid">
                 <div class="service-card" data-service="Deep Home Cleaning" data-price="599" data-category="cleaning">
-                    <div class="service-image" data-image="https://images.unsplash.com/photo-1581094792469-33d8320a26c9?w=800" style="background: url('https://images.unsplash.com/photo-1581094792469-33d8320a26c9?w=800'); background-size: cover; background-position: center;"></div>
+                    <div class="service-image"
+                        data-image="https://images.unsplash.com/photo-1581094792469-33d8320a26c9?w=800"
+                        style="background: url('https://images.unsplash.com/photo-1581094792469-33d8320a26c9?w=800'); background-size: cover; background-position: center;">
+                    </div>
                     <div class="service-content">
                         <div class="service-rating">
                             <span class="stars">★★★★★</span>
@@ -1583,13 +1824,17 @@
                         <p>Professional deep cleaning services for your home.</p>
                         <div class="service-footer">
                             <span class="price">₹599</span>
-                            <button class="book-btn" onclick="initiateBooking('Deep Home Cleaning', 599)">Book Now</button>
+                            <button class="book-btn" onclick="initiateBooking('Deep Home Cleaning', 599)">Book
+                                Now</button>
                         </div>
                     </div>
                 </div>
 
                 <div class="service-card" data-service="Plumbing Services" data-price="449" data-category="plumbing">
-                    <div class="service-image" data-image="https://images.unsplash.com/photo-1603792553768-2dba5312db6c?w=800" style="background: url('https://images.unsplash.com/photo-1603792553768-2dba5312db6c?w=800'); background-size: cover; background-position: center;"></div>
+                    <div class="service-image"
+                        data-image="https://images.unsplash.com/photo-1603792553768-2dba5312db6c?w=800"
+                        style="background: url('https://images.unsplash.com/photo-1603792553768-2dba5312db6c?w=800'); background-size: cover; background-position: center;">
+                    </div>
                     <div class="service-content">
                         <div class="service-rating">
                             <span class="stars">★★★★★</span>
@@ -1599,13 +1844,18 @@
                         <p>Expert plumbing repairs and installations by licensed plumbers.</p>
                         <div class="service-footer">
                             <span class="price">₹449</span>
-                            <button class="book-btn" onclick="initiateBooking('Plumbing Services', 449)">Book Now</button>
+                            <button class="book-btn" onclick="initiateBooking('Plumbing Services', 449)">Book
+                                Now</button>
                         </div>
                     </div>
                 </div>
 
-                <div class="service-card" data-service="Electrical Services" data-price="399" data-category="electrical">
-                    <div class="service-image" data-image="https://images.unsplash.com/photo-1581094792469-33d8320a26c9?w=800" style="background: url('https://images.unsplash.com/photo-1581094792469-33d8320a26c9?w=800'); background-size: cover; background-position: center;"></div>
+                <div class="service-card" data-service="Electrical Services" data-price="399"
+                    data-category="electrical">
+                    <div class="service-image"
+                        data-image="https://images.unsplash.com/photo-1581094792469-33d8320a26c9?w=800"
+                        style="background: url('https://images.unsplash.com/photo-1581094792469-33d8320a26c9?w=800'); background-size: cover; background-position: center;">
+                    </div>
                     <div class="service-content">
                         <div class="service-rating">
                             <span class="stars">★★★★★</span>
@@ -1615,13 +1865,17 @@
                         <p>Expert electrical repairs and installations by licensed electricians.</p>
                         <div class="service-footer">
                             <span class="price">₹399</span>
-                            <button class="book-btn" onclick="initiateBooking('Electrical Services', 399)">Book Now</button>
+                            <button class="book-btn" onclick="initiateBooking('Electrical Services', 399)">Book
+                                Now</button>
                         </div>
                     </div>
                 </div>
 
                 <div class="service-card" data-service="Interior Painting" data-price="999" data-category="painting">
-                    <div class="service-image" data-image="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800" style="background: url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800'); background-size: cover; background-position: center;"></div>
+                    <div class="service-image"
+                        data-image="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800"
+                        style="background: url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800'); background-size: cover; background-position: center;">
+                    </div>
                     <div class="service-content">
                         <div class="service-rating">
                             <span class="stars">★★★★★</span>
@@ -1631,13 +1885,17 @@
                         <p>Professional interior painting with premium quality paints.</p>
                         <div class="service-footer">
                             <span class="price">₹999</span>
-                            <button class="book-btn" onclick="initiateBooking('Interior Painting', 999)">Book Now</button>
+                            <button class="book-btn" onclick="initiateBooking('Interior Painting', 999)">Book
+                                Now</button>
                         </div>
                     </div>
                 </div>
 
                 <div class="service-card" data-service="AC Service & Repair" data-price="299" data-category="ac">
-                    <div class="service-image" data-image="https://images.unsplash.com/photo-1580114818148-77ea0a9961ca?w=800" style="background: url('https://images.unsplash.com/photo-1580114818148-77ea0a9961ca?w=800'); background-size: cover; background-position: center;"></div>
+                    <div class="service-image"
+                        data-image="https://images.unsplash.com/photo-1580114818148-77ea0a9961ca?w=800"
+                        style="background: url('https://images.unsplash.com/photo-1580114818148-77ea0a9961ca?w=800'); background-size: cover; background-position: center;">
+                    </div>
                     <div class="service-content">
                         <div class="service-rating">
                             <span class="stars">★★★★★</span>
@@ -1647,13 +1905,17 @@
                         <p>Complete AC servicing, repair and installation services.</p>
                         <div class="service-footer">
                             <span class="price">₹299</span>
-                            <button class="book-btn" onclick="initiateBooking('AC Service & Repair', 299)">Book Now</button>
+                            <button class="book-btn" onclick="initiateBooking('AC Service & Repair', 299)">Book
+                                Now</button>
                         </div>
                     </div>
                 </div>
 
                 <div class="service-card" data-service="Carpentry Services" data-price="699" data-category="carpentry">
-                    <div class="service-image" data-image="https://images.unsplash.com/photo-1581783898377-1c85bf937427?w=800" style="background: url('https://images.unsplash.com/photo-1581783898377-1c85bf937427?w=800'); background-size: cover; background-position: center;"></div>
+                    <div class="service-image"
+                        data-image="https://images.unsplash.com/photo-1581783898377-1c85bf937427?w=800"
+                        style="background: url('https://images.unsplash.com/photo-1581783898377-1c85bf937427?w=800'); background-size: cover; background-position: center;">
+                    </div>
                     <div class="service-content">
                         <div class="service-rating">
                             <span class="stars">★★★★★</span>
@@ -1663,13 +1925,17 @@
                         <p>Custom furniture design and wood repairs.</p>
                         <div class="service-footer">
                             <span class="price">₹699</span>
-                            <button class="book-btn" onclick="initiateBooking('Carpentry Services', 699)">Book Now</button>
+                            <button class="book-btn" onclick="initiateBooking('Carpentry Services', 699)">Book
+                                Now</button>
                         </div>
                     </div>
                 </div>
 
                 <div class="service-card" data-service="Pest Control" data-price="599" data-category="pest">
-                    <div class="service-image" data-image="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=800" style="background: url('https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=800'); background-size: cover; background-position: center;"></div>
+                    <div class="service-image"
+                        data-image="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=800"
+                        style="background: url('https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=800'); background-size: cover; background-position: center;">
+                    </div>
                     <div class="service-content">
                         <div class="service-rating">
                             <span class="stars">★★★★★</span>
@@ -1685,7 +1951,10 @@
                 </div>
 
                 <div class="service-card" data-service="Home Security" data-price="1299" data-category="security">
-                    <div class="service-image" data-image="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800" style="background: url('https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800'); background-size: cover; background-position: center;"></div>
+                    <div class="service-image"
+                        data-image="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800"
+                        style="background: url('https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800'); background-size: cover; background-position: center;">
+                    </div>
                     <div class="service-content">
                         <div class="service-rating">
                             <span class="stars">★★★★★</span>
@@ -1701,7 +1970,10 @@
                 </div>
 
                 <div class="service-card" data-service="Water Purifier" data-price="399" data-category="water">
-                    <div class="service-image" data-image="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800" style="background: url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800'); background-size: cover; background-position: center;"></div>
+                    <div class="service-image"
+                        data-image="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800"
+                        style="background: url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800'); background-size: cover; background-position: center;">
+                    </div>
                     <div class="service-content">
                         <div class="service-rating">
                             <span class="stars">★★★★★</span>
@@ -1717,7 +1989,10 @@
                 </div>
 
                 <div class="service-card" data-service="Solar Installation" data-price="2499" data-category="solar">
-                    <div class="service-image" data-image="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800" style="background: url('https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800'); background-size: cover; background-position: center;"></div>
+                    <div class="service-image"
+                        data-image="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"
+                        style="background: url('https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800'); background-size: cover; background-position: center;">
+                    </div>
                     <div class="service-content">
                         <div class="service-rating">
                             <span class="stars">★★★★★</span>
@@ -1727,13 +2002,17 @@
                         <p>Solar panel installation and maintenance.</p>
                         <div class="service-footer">
                             <span class="price">₹2499</span>
-                            <button class="book-btn" onclick="initiateBooking('Solar Installation', 2499)">Book Now</button>
+                            <button class="book-btn" onclick="initiateBooking('Solar Installation', 2499)">Book
+                                Now</button>
                         </div>
                     </div>
                 </div>
 
                 <div class="service-card" data-service="Garden Maintenance" data-price="799" data-category="garden">
-                    <div class="service-image" data-image="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800" style="background: url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800'); background-size: cover; background-position: center;"></div>
+                    <div class="service-image"
+                        data-image="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800"
+                        style="background: url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800'); background-size: cover; background-position: center;">
+                    </div>
                     <div class="service-content">
                         <div class="service-rating">
                             <span class="stars">★★★★★</span>
@@ -1743,13 +2022,17 @@
                         <p>Lawn care and garden landscaping services.</p>
                         <div class="service-footer">
                             <span class="price">₹799</span>
-                            <button class="book-btn" onclick="initiateBooking('Garden Maintenance', 799)">Book Now</button>
+                            <button class="book-btn" onclick="initiateBooking('Garden Maintenance', 799)">Book
+                                Now</button>
                         </div>
                     </div>
                 </div>
 
                 <div class="service-card" data-service="Home Insurance" data-price="199" data-category="insurance">
-                    <div class="service-image" data-image="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=800" style="background: url('https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=800'); background-size: cover; background-position: center;"></div>
+                    <div class="service-image"
+                        data-image="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=800"
+                        style="background: url('https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=800'); background-size: cover; background-position: center;">
+                    </div>
                     <div class="service-content">
                         <div class="service-rating">
                             <span class="stars">★★★★★</span>
@@ -1763,11 +2046,11 @@
                         </div>
                     </div>
                 </div>
-                </div>
-            </section>
-                        
-                                    </div>
-        </div>
+            </div>
+    </section>
+
+    </div>
+    </div>
     </div>
 
     <!-- Auth Modal -->
@@ -1778,7 +2061,7 @@
                 <h2>Welcome to Service Hub</h2>
                 <p>Your trusted home services partner</p>
             </div>
-            
+
             <div class="auth-tabs">
                 <button class="auth-tab active" onclick="switchAuthTab('login')">Login</button>
                 <button class="auth-tab" onclick="switchAuthTab('signup')">Sign Up</button>
@@ -1830,7 +2113,7 @@
     <div class="booking-modal" id="bookingModal">
         <div class="booking-container">
             <button class="auth-close" onclick="closeBookingModal()">×</button>
-            
+
             <!-- Progress Steps -->
             <div class="booking-progress">
                 <div class="progress-step active" id="step1">
@@ -1872,10 +2155,11 @@
                         <label for="serviceAddress">Service Address</label>
                         <input type="text" id="serviceAddress" required placeholder="Enter your complete address">
                     </div>
-                    
+
                     <div class="form-group">
                         <label for="serviceDescription">Describe your requirement</label>
-                        <textarea id="serviceDescription" rows="4" required placeholder="Please describe what service you need..."></textarea>
+                        <textarea id="serviceDescription" rows="4" required
+                            placeholder="Please describe what service you need..."></textarea>
                     </div>
 
                     <div class="form-group">
@@ -1997,7 +2281,7 @@
                     <div class="confirmation-icon">✓</div>
                     <h3>Booking Confirmed!</h3>
                     <p>Your service has been successfully booked. A professional will contact you shortly.</p>
-                    
+
                     <div class="booking-details">
                         <div class="detail-item">
                             <span>📅 Booking ID:</span>
@@ -2096,10 +2380,12 @@
             <div class="recent-bookings">
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
                     <h3 id="bookingsSectionTitle">Recent Bookings</h3>
-                    <button class="btn-secondary" onclick="showRecentBookings()" id="showRecentBtn" style="display: none; padding: 0.5rem 1rem; font-size: 0.9rem;">Show Recent</button>
+                    <button class="btn-secondary" onclick="showRecentBookings()" id="showRecentBtn"
+                        style="display: none; padding: 0.5rem 1rem; font-size: 0.9rem;">Show Recent</button>
                 </div>
                 <div class="booking-list" id="recentBookingsList">
-                    <p style="color: #6b7280; text-align: center; padding: 2rem;">No bookings yet. Book your first service to get started!</p>
+                    <p style="color: #6b7280; text-align: center; padding: 2rem;">No bookings yet. Book your first
+                        service to get started!</p>
                 </div>
             </div>
 
@@ -2164,77 +2450,144 @@
             }
         }
 
+        // Backend API Configuration
+        const API_BASE_URL = window.location.hostname === 'localhost' ? 'http://localhost:3000/api' : '/api';
+
         // Authentication Functions
-        function handleLogin(event) {
+        async function handleLogin(event) {
             event.preventDefault();
-            
+
             const email = document.getElementById('loginEmail').value;
             const password = document.getElementById('loginPassword').value;
-            
-            // Simulate authentication (in real app, this would be server-side)
-            if (email && password) {
-                localStorage.setItem('isLoggedIn', 'true');
-                localStorage.setItem('userName', email.split('@')[0]);
-                localStorage.setItem('userEmail', email);
-                localStorage.setItem('userPhone', '+91 9153167088');
-                localStorage.setItem('memberSince', new Date().toLocaleDateString());
-                
-                closeAuthModal();
-                checkAuthStatus();
-                showNotification('Login successful! Welcome back!', 'success');
+
+            try {
+                const response = await fetch(`${API_BASE_URL}/auth/login`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ email, password })
+                });
+
+                const data = await response.json();
+
+                if (response.ok) {
+                    // Store user data and token
+                    localStorage.setItem('isLoggedIn', 'true');
+                    localStorage.setItem('authToken', data.token);
+                    localStorage.setItem('userName', data.user.name);
+                    localStorage.setItem('userEmail', data.user.email);
+                    localStorage.setItem('userPhone', data.user.phone);
+                    localStorage.setItem('memberSince', data.user.memberSince);
+
+                    closeAuthModal();
+                    checkAuthStatus();
+                    showNotification('Login successful! Welcome back!', 'success');
+                } else {
+                    showNotification(data.error || 'Login failed', 'error');
+                }
+            } catch (error) {
+                console.error('Login error:', error);
+                showNotification('Network error. Please try again.', 'error');
             }
         }
 
-        function handleSignup(event) {
+        async function handleSignup(event) {
             event.preventDefault();
-            
+
             const name = document.getElementById('signupName').value;
             const email = document.getElementById('signupEmail').value;
             const phone = document.getElementById('signupPhone').value;
             const password = document.getElementById('signupPassword').value;
-            
-            // Simulate registration (in real app, this would be server-side)
-            if (name && email && password) {
-                localStorage.setItem('isLoggedIn', 'true');
-                localStorage.setItem('userName', name);
-                localStorage.setItem('userEmail', email);
-                localStorage.setItem('userPhone', phone);
-                localStorage.setItem('memberSince', new Date().toLocaleDateString());
-                
-                closeAuthModal();
-                checkAuthStatus();
-                showNotification('Account created successfully! Welcome to Service Hub!', 'success');
+
+            try {
+                const response = await fetch(`${API_BASE_URL}/auth/register`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ name, email, phone, password })
+                });
+
+                const data = await response.json();
+
+                if (response.ok) {
+                    // Store user data and token
+                    localStorage.setItem('isLoggedIn', 'true');
+                    localStorage.setItem('authToken', data.token);
+                    localStorage.setItem('userName', data.user.name);
+                    localStorage.setItem('userEmail', data.user.email);
+                    localStorage.setItem('userPhone', data.user.phone);
+                    localStorage.setItem('memberSince', data.user.memberSince);
+
+                    closeAuthModal();
+                    checkAuthStatus();
+                    showNotification('Account created successfully! Welcome to Service Hub!', 'success');
+                } else {
+                    showNotification(data.error || 'Registration failed', 'error');
+                }
+            } catch (error) {
+                console.error('Signup error:', error);
+                showNotification('Network error. Please try again.', 'error');
             }
         }
 
-        function socialLogin(provider) {
-            // Simulate social login (in real app, this would integrate with OAuth)
+        async function socialLogin(provider) {
+            // Simulate social login with backend
             const userData = {
                 google: { name: 'Google User', email: 'user@gmail.com' },
                 facebook: { name: 'Facebook User', email: 'user@facebook.com' }
             };
-            
+
             const user = userData[provider];
             if (!user) return;
-            
-            localStorage.setItem('isLoggedIn', 'true');
-            localStorage.setItem('userName', user.name);
-            localStorage.setItem('userEmail', user.email);
-            localStorage.setItem('userPhone', '+91 9153167088');
-            localStorage.setItem('memberSince', new Date().toLocaleDateString());
-            
-            closeAuthModal();
-            checkAuthStatus();
-            showNotification(`Logged in with ${provider}!`, 'success');
+
+            try {
+                const response = await fetch(`${API_BASE_URL}/auth/social`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        provider,
+                        name: user.name,
+                        email: user.email,
+                        phone: ''
+                    })
+                });
+
+                const data = await response.json();
+
+                if (response.ok) {
+                    localStorage.setItem('isLoggedIn', 'true');
+                    localStorage.setItem('authToken', data.token);
+                    localStorage.setItem('userName', data.user.name);
+                    localStorage.setItem('userEmail', data.user.email);
+                    localStorage.setItem('userPhone', data.user.phone);
+                    localStorage.setItem('memberSince', data.user.memberSince);
+
+                    closeAuthModal();
+                    checkAuthStatus();
+                    showNotification(`Logged in with ${provider}!`, 'success');
+                } else {
+                    showNotification(data.error || 'Social login failed', 'error');
+                }
+            } catch (error) {
+                console.error('Social login error:', error);
+                showNotification('Network error. Please try again.', 'error');
+            }
         }
 
+        // Enhanced logout function
         function logout() {
-            localStorage.setItem('isLoggedIn', 'false');
+            // Clear all auth data
+            localStorage.removeItem('isLoggedIn');
+            localStorage.removeItem('authToken');
             localStorage.removeItem('userName');
             localStorage.removeItem('userEmail');
             localStorage.removeItem('userPhone');
             localStorage.removeItem('memberSince');
-            
+
             closeProfileModal();
             checkAuthStatus();
             showNotification('Logged out successfully!', 'info');
@@ -2291,7 +2644,7 @@
                 if (currentBookingStep < 4) {
                     currentBookingStep++;
                     updateBookingSteps();
-                    
+
                     // Update summary when reaching payment step
                     if (currentBookingStep === 3) {
                         updateBookingSummary();
@@ -2312,7 +2665,7 @@
             for (let i = 1; i <= 4; i++) {
                 const step = document.getElementById(`step${i}`);
                 const stepContent = document.getElementById(`bookingStep${i}`);
-                
+
                 if (i < currentBookingStep) {
                     step.classList.add('completed');
                     step.classList.remove('active');
@@ -2329,46 +2682,46 @@
         }
 
         function validateCurrentStep() {
-            switch(currentBookingStep) {
+            switch (currentBookingStep) {
                 case 1:
                     const address = document.getElementById('serviceAddress').value;
                     const description = document.getElementById('serviceDescription').value;
                     const urgency = document.getElementById('serviceUrgency').value;
-                    
+
                     if (!address || !description || !urgency) {
                         showNotification('Please fill all required fields', 'error');
                         return false;
                     }
-                    
+
                     bookingData.address = address;
                     bookingData.description = description;
                     bookingData.urgency = urgency;
                     return true;
-                    
+
                 case 2:
                     const date = document.getElementById('serviceDate').value;
                     const timeSlot = document.getElementById('selectedTimeSlot').value;
-                    
+
                     if (!date || !timeSlot) {
                         showNotification('Please select date and time slot', 'error');
                         return false;
                     }
-                    
+
                     bookingData.date = date;
                     bookingData.timeSlot = timeSlot;
                     return true;
-                    
+
                 case 3:
                     const payment = document.getElementById('selectedPayment').value;
-                    
+
                     if (!payment) {
                         showNotification('Please select a payment method', 'error');
                         return false;
                     }
-                    
+
                     bookingData.paymentMethod = payment;
                     return true;
-                    
+
                 default:
                     return true;
             }
@@ -2379,7 +2732,7 @@
             document.querySelectorAll('.time-slot').forEach(slot => {
                 slot.classList.remove('selected');
             });
-            
+
             // Add selection to clicked element
             element.classList.add('selected');
             document.getElementById('selectedTimeSlot').value = timeSlot;
@@ -2390,7 +2743,7 @@
             document.querySelectorAll('.payment-option').forEach(option => {
                 option.classList.remove('selected');
             });
-            
+
             // Add selection to clicked element
             element.classList.add('selected');
             document.getElementById('selectedPayment').value = method;
@@ -2401,63 +2754,379 @@
             document.getElementById('summaryDate').textContent = new Date(bookingData.date).toLocaleDateString();
             document.getElementById('summaryTime').textContent = bookingData.timeSlot;
             document.getElementById('summaryUrgency').textContent = bookingData.urgency.charAt(0).toUpperCase() + bookingData.urgency.slice(1);
-            
+
             // Calculate total with urgency charges
             let total = bookingData.price;
             if (bookingData.urgency === 'urgent') total += 200;
             if (bookingData.urgency === 'emergency') total += 500;
-            
+
             bookingData.totalPrice = total;
             document.getElementById('summaryTotal').textContent = `₹${total}`;
         }
 
         function processPayment() {
             if (!validateCurrentStep()) return;
-            
+
             // Show processing state
             showNotification('Processing payment...', 'info');
-            
+
             // Simulate payment processing
             setTimeout(() => {
                 // Generate booking ID
                 const bookingId = 'BK' + Date.now().toString().slice(-8);
-                
+
                 // Update confirmation page
                 document.getElementById('bookingId').textContent = bookingId;
                 document.getElementById('confirmedService').textContent = bookingData.serviceName;
                 document.getElementById('confirmedContact').textContent = localStorage.getItem('userPhone') || '+91 9876543210';
                 document.getElementById('confirmedTime').textContent = `${new Date(bookingData.date).toLocaleDateString()} • ${bookingData.timeSlot}`;
-                
+
                 // Move to confirmation step
                 currentBookingStep = 4;
                 updateBookingSteps();
-                
+
                 // Save booking to localStorage (in real app, this would be saved to database)
                 saveBooking(bookingId);
-                
+
                 showNotification('Payment successful! Booking confirmed.', 'success');
             }, 2000);
         }
 
-        function saveBooking(bookingId) {
+        async function saveBooking(bookingId) {
             const booking = {
                 id: bookingId,
                 service: bookingData.serviceName,
                 date: bookingData.date,
                 timeSlot: bookingData.timeSlot,
                 price: bookingData.totalPrice,
-                status: 'scheduled',
+                status: 'pending',
                 urgency: bookingData.urgency,
                 address: bookingData.address,
                 description: bookingData.description,
                 paymentMethod: bookingData.paymentMethod,
-                bookedAt: new Date().toISOString()
+                bookedAt: new Date().toISOString(),
+                trackingStatus: 'pending',
+                estimatedTime: bookingData.urgency === 'normal' ? 15 : bookingData.urgency === 'urgent' ? 17 : 20,
+                actualTime: null
             };
-            
-            // Get existing bookings or create new array
-            let bookings = JSON.parse(localStorage.getItem('userBookings') || '[]');
-            bookings.unshift(booking); // Add to beginning
-            localStorage.setItem('userBookings', JSON.stringify(bookings));
+
+            try {
+                // Save to backend
+                const token = localStorage.getItem('authToken');
+                const response = await fetch(`${API_BASE_URL}/bookings`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${token}`
+                    },
+                    body: JSON.stringify({
+                        serviceName: bookingData.serviceName,
+                        price: bookingData.price,
+                        date: bookingData.date,
+                        timeSlot: bookingData.timeSlot,
+                        urgency: bookingData.urgency,
+                        address: bookingData.address,
+                        description: bookingData.description,
+                        paymentMethod: bookingData.paymentMethod
+                    })
+                });
+
+                const result = await response.json();
+
+                if (response.ok) {
+                    // Get existing bookings or create new array
+                    let bookings = JSON.parse(localStorage.getItem('userBookings') || '[]');
+                    bookings.unshift(result.booking || booking); // Add to beginning
+                    localStorage.setItem('userBookings', JSON.stringify(bookings));
+
+                    // Update dashboard stats
+                    updateDashboardStats();
+
+                    showNotification('Booking confirmed! Tracking started.', 'success');
+                } else {
+                    // Fallback for demo purposes if backend returns error
+                    console.warn('Server error, falling back to local storage');
+                    let bookings = JSON.parse(localStorage.getItem('userBookings') || '[]');
+                    bookings.unshift(booking);
+                    localStorage.setItem('userBookings', JSON.stringify(bookings));
+
+                    updateDashboardStats();
+                    showNotification('Booking confirmed! (Demo Mode)', 'success');
+
+                    // Show confirmation steps or transition
+                    setTimeout(() => {
+                        closeBookingModal();
+                        showNotification('You can track your booking in the dashboard', 'info');
+                    }, 1500);
+                }
+            } catch (error) {
+                console.error('Save booking error:', error);
+                // Fallback to localStorage if network request fails completely
+                let bookings = JSON.parse(localStorage.getItem('userBookings') || '[]');
+                bookings.unshift(booking);
+                localStorage.setItem('userBookings', JSON.stringify(bookings));
+
+                updateDashboardStats();
+                showNotification('Booking confirmed! (Network Fallback)', 'success');
+
+                setTimeout(() => {
+                    closeBookingModal();
+                    showNotification('You can track your booking in the dashboard', 'info');
+                }, 1500);
+            }
+        }
+
+        // Load bookings from backend
+        async function loadBookings() {
+            try {
+                const token = localStorage.getItem('authToken');
+                if (!token) {
+                    loadBookingsFromLocalStorage();
+                    return;
+                }
+
+                const response = await fetch(`${API_BASE_URL}/bookings`, {
+                    headers: {
+                        'Authorization': `Bearer ${token}`
+                    }
+                });
+
+                const result = await response.json();
+
+                if (response.ok) {
+                    localStorage.setItem('userBookings', JSON.stringify(result.bookings));
+                    displayBookings(result.bookings);
+                    updateDashboardStats();
+                } else {
+                    loadBookingsFromLocalStorage();
+                }
+            } catch (error) {
+                console.error('Load bookings error:', error);
+                loadBookingsFromLocalStorage();
+            }
+        }
+
+        function loadBookingsFromLocalStorage() {
+            const bookings = JSON.parse(localStorage.getItem('userBookings') || '[]');
+            displayBookings(bookings);
+            updateDashboardStats();
+        }
+
+        // Display bookings with tracking
+        function displayBookings(bookings) {
+            const bookingsList = document.getElementById('recentBookingsList');
+
+            if (bookings.length === 0) {
+                bookingsList.innerHTML = '<p style="color: #6b7280; text-align: center; padding: 2rem;">No bookings yet. Book your first service to get started!</p>';
+                return;
+            }
+
+            bookingsList.innerHTML = bookings.map(booking => {
+                const statusColor = {
+                    'pending': '#f59e0b',
+                    'assigned': '#3b82f6',
+                    'in-progress': '#10b981',
+                    'completed': '#059669',
+                    'cancelled': '#ef4444'
+                }[booking.status] || '#6b7280';
+
+                const trackingColor = {
+                    'pending': '#f59e0b',
+                    'assigned': '#3b82f6',
+                    'in-progress': '#10b981',
+                    'completed': '#059669'
+                }[booking.trackingStatus] || '#6b7280';
+
+                return `
+                    <div class="booking-item" onclick="viewBookingTracking('${booking.id}')">
+                        <div class="booking-header">
+                            <div class="booking-service">${booking.service}</div>
+                            <div class="booking-status" style="background: ${statusColor}; color: white;">
+                                ${getStatusText(booking.status)}
+                            </div>
+                        </div>
+                        <div class="booking-details">
+                            <div class="booking-info">
+                                <span class="booking-label">📅 Date:</span>
+                                <span>${new Date(booking.date).toLocaleDateString()}</span>
+                            </div>
+                            <div class="booking-info">
+                                <span class="booking-label">⏰ Time:</span>
+                                <span>${booking.timeSlot}</span>
+                            </div>
+                            <div class="booking-info">
+                                <span class="booking-label">💰 Price:</span>
+                                <span>₹${booking.price}</span>
+                            </div>
+                            <div class="booking-info">
+                                <span class="booking-label">⚡ Tracking:</span>
+                                <span style="color: ${trackingColor}; font-weight: 600;">
+                                    ${getTrackingText(booking.trackingStatus, booking.estimatedTime, booking.actualTime)}
+                                </span>
+                            </div>
+                        </div>
+                        <div class="booking-actions">
+                            <button class="btn-primary" onclick="event.stopPropagation(); viewBookingTracking('${booking.id}')">
+                                📍 Track
+                            </button>
+                            ${booking.status === 'pending' ? `
+                                <button class="btn-secondary" onclick="event.stopPropagation(); cancelBooking('${booking.id}')">
+                                    ❌ Cancel
+                                </button>
+                            ` : ''}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function getStatusText(status) {
+            const statusMap = {
+                'pending': 'Pending',
+                'assigned': 'Assigned',
+                'in-progress': 'In Progress',
+                'completed': 'Completed',
+                'cancelled': 'Cancelled'
+            };
+            return statusMap[status] || status;
+        }
+
+        function getTrackingText(trackingStatus, estimatedTime, actualTime) {
+            const timeText = actualTime ? `${actualTime} min` : `Est. ${estimatedTime} min`;
+
+            const trackingMap = {
+                'pending': `⏳ ${timeText} - Awaiting assignment`,
+                'assigned': `👨‍🔧 ${timeText} - Professional assigned`,
+                'in-progress': `🔧 ${timeText} - Work in progress`,
+                'completed': `✅ ${actualTime || estimatedTime} min - Completed`,
+                'cancelled': '❌ Cancelled'
+            };
+
+            return trackingMap[trackingStatus] || `⏳ ${timeText} - Tracking`;
+        }
+
+        // View detailed tracking
+        async function viewBookingTracking(bookingId) {
+            try {
+                const token = localStorage.getItem('authToken');
+                const response = await fetch(`${API_BASE_URL}/bookings/${bookingId}/tracking`, {
+                    headers: {
+                        'Authorization': `Bearer ${token}`
+                    }
+                });
+
+                const result = await response.json();
+
+                if (response.ok) {
+                    showTrackingModal(result.booking, result.trackingLogs);
+                } else {
+                    showNotification('Failed to load tracking information', 'error');
+                }
+            } catch (error) {
+                console.error('Tracking error:', error);
+                showNotification('Network error. Please try again.', 'error');
+            }
+        }
+
+        // Cancel booking
+        async function cancelBooking(bookingId) {
+            if (!confirm('Are you sure you want to cancel this booking?')) {
+                try {
+                    const token = localStorage.getItem('authToken');
+                    const response = await fetch(`${API_BASE_URL}/bookings/${bookingId}/status`, {
+                        method: 'PUT',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Authorization': `Bearer ${token}`
+                        },
+                        body: JSON.stringify({
+                            status: 'cancelled',
+                            trackingStatus: 'cancelled'
+                        })
+                    });
+
+                    const result = await response.json();
+
+                    if (response.ok) {
+                        showNotification('Booking cancelled successfully', 'success');
+                        loadBookings(); // Reload bookings
+                    } else {
+                        showNotification(result.error || 'Failed to cancel booking', 'error');
+                    }
+                } catch (error) {
+                    console.error('Cancel booking error:', error);
+                    showNotification('Network error. Please try again.', 'error');
+                }
+            }
+        }
+
+        // Show tracking modal
+        function showTrackingModal(booking, trackingLogs) {
+            // Create tracking modal
+            const modal = document.createElement('div');
+            modal.className = 'tracking-modal';
+            modal.innerHTML = `
+                <div class="tracking-container">
+                    <div class="tracking-header">
+                        <h3>📍 Service Tracking</h3>
+                        <button class="tracking-close" onclick="closeTrackingModal()">×</button>
+                    </div>
+                    <div class="tracking-content">
+                        <div class="tracking-info">
+                            <h4>${booking.service}</h4>
+                            <p><strong>Booking ID:</strong> ${booking.id}</p>
+                            <p><strong>Status:</strong> <span style="color: ${getStatusColor(booking.status)};">${getStatusText(booking.status)}</span></p>
+                            <p><strong>Estimated Time:</strong> ${booking.estimatedTime} minutes</p>
+                            ${booking.actualTime ? `<p><strong>Actual Time:</strong> ${booking.actualTime} minutes</p>` : ''}
+                        </div>
+                        <div class="tracking-timeline">
+                            <h4>Tracking Timeline</h4>
+                            ${trackingLogs.map(log => `
+                                <div class="timeline-item">
+                                    <div class="timeline-time">${new Date(log.timestamp).toLocaleString()}</div>
+                                    <div class="timeline-status">${log.status}</div>
+                                    <div class="timeline-notes">${log.notes || ''}</div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            document.body.appendChild(modal);
+        }
+
+        function closeTrackingModal() {
+            const modal = document.querySelector('.tracking-modal');
+            if (modal) {
+                modal.remove();
+            }
+        }
+
+        function getStatusColor(status) {
+            const colors = {
+                'pending': '#f59e0b',
+                'assigned': '#3b82f6',
+                'in-progress': '#10b981',
+                'completed': '#059669',
+                'cancelled': '#ef4444'
+            };
+            return colors[status] || '#6b7280';
+        }
+
+        // Update dashboard stats
+        function updateDashboardStats() {
+            const bookings = JSON.parse(localStorage.getItem('userBookings') || '[]');
+            const totalBookings = bookings.length;
+            const totalSpent = bookings.reduce((sum, booking) => sum + (booking.price || 0), 0);
+            const completedBookings = bookings.filter(b => b.status === 'completed').length;
+
+            // Update DOM
+            const totalBookingsEl = document.getElementById('totalBookings');
+            const totalSpentEl = document.getElementById('totalSpent');
+
+            if (totalBookingsEl) totalBookingsEl.textContent = totalBookings;
+            if (totalSpentEl) totalSpentEl.textContent = `₹${totalSpent}`;
         }
 
         function viewMyBookings() {
@@ -2473,10 +3142,10 @@
             document.getElementById('profileDisplayEmail').textContent = localStorage.getItem('userEmail') || '-';
             document.getElementById('profileDisplayPhone').textContent = localStorage.getItem('userPhone') || '-';
             document.getElementById('profileDisplayJoined').textContent = localStorage.getItem('memberSince') || '-';
-            
+
             // Update dashboard stats (simulate real-time data)
             updateDashboardStats();
-            
+
             document.getElementById('profileModal').classList.add('active');
         }
 
@@ -2488,14 +3157,14 @@
             // Load real booking data from localStorage
             const bookings = JSON.parse(localStorage.getItem('userBookings') || '[]');
             const totalBookings = bookings.length;
-            
+
             // Calculate total spent
             const totalSpent = bookings.reduce((sum, booking) => sum + (booking.price || 0), 0);
-            
+
             // Update dashboard with real data
             document.getElementById('totalBookings').textContent = totalBookings;
             document.getElementById('totalSpent').textContent = `₹${totalSpent.toLocaleString()}`;
-            
+
             // Load recent bookings (max 3)
             loadRecentBookings();
         }
@@ -2503,12 +3172,12 @@
         function loadRecentBookings() {
             const bookings = JSON.parse(localStorage.getItem('userBookings') || '[]');
             const recentBookingsList = document.getElementById('recentBookingsList');
-            
+
             if (bookings.length === 0) {
                 recentBookingsList.innerHTML = '<p style="color: #6b7280; text-align: center; padding: 2rem;">No bookings yet. Book your first service to get started!</p>';
                 return;
             }
-            
+
             // Show only first 3 bookings
             const recentBookings = bookings.slice(0, 3);
             recentBookingsList.innerHTML = recentBookings.map(booking => createBookingHTML(booking)).join('');
@@ -2519,17 +3188,17 @@
             const recentBookingsList = document.getElementById('recentBookingsList');
             const bookingsSectionTitle = document.getElementById('bookingsSectionTitle');
             const showRecentBtn = document.getElementById('showRecentBtn');
-            
+
             if (bookings.length === 0) {
                 showNotification('No bookings to show', 'info');
                 return;
             }
-            
+
             // Update title and show all bookings
             bookingsSectionTitle.textContent = 'All Bookings';
             showRecentBtn.style.display = 'block';
             recentBookingsList.innerHTML = bookings.map(booking => createBookingHTML(booking)).join('');
-            
+
             // Scroll to bookings section
             document.querySelector('.recent-bookings').scrollIntoView({ behavior: 'smooth' });
             showNotification(`Showing all ${bookings.length} bookings`, 'info');
@@ -2538,12 +3207,12 @@
         function showRecentBookings() {
             const bookingsSectionTitle = document.getElementById('bookingsSectionTitle');
             const showRecentBtn = document.getElementById('showRecentBtn');
-            
+
             // Reset to recent bookings view
             bookingsSectionTitle.textContent = 'Recent Bookings';
             showRecentBtn.style.display = 'none';
             loadRecentBookings();
-            
+
             showNotification('Showing recent bookings', 'info');
         }
 
@@ -2562,12 +3231,12 @@
                 'Garden Maintenance': '🌿',
                 'Home Insurance': '📋'
             };
-            
+
             const serviceIcon = serviceIcons[booking.service] || '🔧';
             const statusClass = getStatusClass(booking.status);
             const statusText = getStatusText(booking.status);
             const formattedDate = new Date(booking.date).toLocaleDateString();
-            
+
             return `
                 <div class="booking-item">
                     <div class="booking-service">
@@ -2588,7 +3257,7 @@
         }
 
         function getStatusClass(status) {
-            switch(status) {
+            switch (status) {
                 case 'completed': return 'completed';
                 case 'in-progress': return 'progress';
                 case 'scheduled': return 'scheduled';
@@ -2597,7 +3266,7 @@
         }
 
         function getStatusText(status) {
-            switch(status) {
+            switch (status) {
                 case 'completed': return 'Completed';
                 case 'in-progress': return 'In Progress';
                 case 'scheduled': return 'Scheduled';
@@ -2633,7 +3302,7 @@
             localStorage.removeItem('userEmail');
             localStorage.removeItem('userPhone');
             localStorage.removeItem('memberSince');
-            
+
             closeProfileModal();
             checkAuthStatus();
             showNotification('Logged out successfully.', 'info');
@@ -2655,9 +3324,9 @@
                 animation: slideInRight 0.3s ease;
             `;
             notification.textContent = message;
-            
+
             document.body.appendChild(notification);
-            
+
             // Remove after 3 seconds
             setTimeout(() => {
                 notification.style.animation = 'slideOutRight 0.3s ease';
@@ -2672,12 +3341,12 @@
             const userMenu = document.getElementById('userMenu');
             const userName = document.getElementById('userName');
             const userAvatar = document.getElementById('userAvatar');
-            
+
             if (isLoggedIn) {
                 // Show user menu
                 authBtn.style.display = 'none';
                 userMenu.style.display = 'flex';
-                
+
                 // Load user data
                 const name = localStorage.getItem('userName') || 'User';
                 userName.textContent = name;
@@ -2688,7 +3357,7 @@
                 userMenu.style.display = 'none';
             }
         }
-        
+
         // Initialize auth status on page load
         document.addEventListener('DOMContentLoaded', checkAuthStatus);
 
@@ -2707,4 +3376,5 @@
         document.head.appendChild(style);
     </script>
 </body>
-</html>  
+
+</html>
